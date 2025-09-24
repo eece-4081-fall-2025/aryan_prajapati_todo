@@ -1,6 +1,6 @@
 # Aryan Prajapati Todo App
 
-This project is a replication of the "five" app provided by the instructor.
+This project is a replication of the "five" app I have named it Todo.
 
 ## Development Stack
 - IDE: Visual Studio Code
