@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+myenv/
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Database
+db.sqlite3
+
+# Django
+*.log
+*.pot
+*.pyc
+media/
+staticfiles/
