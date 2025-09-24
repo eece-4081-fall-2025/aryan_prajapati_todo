@@ -16,4 +16,4 @@ Screenshots of the project setup, migrations, superuser creation, and admin pane
 4. Screenshot 4: folderstructure
 and many more....
 
-*(You can reference each file in `Screenshots/` if you want, e.g., `Screenshots/screenshot1.png`)*
+*(You can reference each file in `Screenshots/` if you want, e.g., `Screenshots/python_version.png`)*
